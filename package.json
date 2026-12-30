@@ -27,8 +27,8 @@
     "fast-glob": "^3.3.3"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.4",
-    "@stagelint/stagelint": "^0.2.2"
+    "@biomejs/biome": "2.6.12",
+    "@stagelint/stagelint": "^0.2.4"
   },
   "peerDependencies": {
     "gatsby": "5.x",
